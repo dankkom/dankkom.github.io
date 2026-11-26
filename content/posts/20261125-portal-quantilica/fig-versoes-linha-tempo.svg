@@ -1,0 +1,26 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 330" width="800" height="330" role="img" aria-label="Linha do tempo de versões">
+  <title>Linha do tempo de versões</title>
+  <desc>Três coletas em sequência: a primeira guarda a versão A; a segunda é dispensada porque o arquivo não mudou; a terceira guarda a versão B e preserva a A.</desc>
+  <rect width="800" height="330" fill="#ffffff"/>
+  <line x1="40" y1="110" x2="760" y2="110" stroke="#374151" stroke-width="2"/>
+  <circle cx="160" cy="110" r="8" fill="#1d4ed8"/>
+  <text x="160" y="60" text-anchor="middle" font-family="Inter, Arial, Helvetica, sans-serif" font-size="16" font-weight="700" fill="#111827">Coleta 1</text>
+  <rect x="60" y="130" width="200" height="110" rx="8" fill="#eff6ff" stroke="#1d4ed8" stroke-width="2"/>
+  <text x="160" y="162" text-anchor="middle" font-family="Inter, Arial, Helvetica, sans-serif" font-size="15" font-weight="700" fill="#111827">Arquivo novo</text>
+  <text x="160" y="188" text-anchor="middle" font-family="Inter, Arial, Helvetica, sans-serif" font-size="14" fill="#374151">Versão A guardada</text>
+  <text x="160" y="214" text-anchor="middle" font-family="Inter, Arial, Helvetica, sans-serif" font-size="13" fill="#374151">Coleta registrada com horário</text>
+  <circle cx="400" cy="110" r="8" fill="#6b7280"/>
+  <text x="400" y="60" text-anchor="middle" font-family="Inter, Arial, Helvetica, sans-serif" font-size="16" font-weight="700" fill="#111827">Coleta 2</text>
+  <rect x="300" y="130" width="200" height="110" rx="8" fill="#f9fafb" stroke="#6b7280" stroke-width="2"/>
+  <text x="400" y="162" text-anchor="middle" font-family="Inter, Arial, Helvetica, sans-serif" font-size="15" font-weight="700" fill="#111827">Arquivo igual</text>
+  <text x="400" y="188" text-anchor="middle" font-family="Inter, Arial, Helvetica, sans-serif" font-size="14" fill="#374151">Dispensada pelo ledger</text>
+  <text x="400" y="214" text-anchor="middle" font-family="Inter, Arial, Helvetica, sans-serif" font-size="13" fill="#374151">Coleta registrada com horário</text>
+  <circle cx="640" cy="110" r="8" fill="#1d4ed8"/>
+  <text x="640" y="60" text-anchor="middle" font-family="Inter, Arial, Helvetica, sans-serif" font-size="16" font-weight="700" fill="#111827">Coleta 3</text>
+  <rect x="540" y="130" width="200" height="110" rx="8" fill="#eff6ff" stroke="#1d4ed8" stroke-width="2"/>
+  <text x="640" y="162" text-anchor="middle" font-family="Inter, Arial, Helvetica, sans-serif" font-size="15" font-weight="700" fill="#111827">Arquivo mudou</text>
+  <text x="640" y="188" text-anchor="middle" font-family="Inter, Arial, Helvetica, sans-serif" font-size="14" fill="#374151">Versão B guardada; A intacta</text>
+  <text x="640" y="214" text-anchor="middle" font-family="Inter, Arial, Helvetica, sans-serif" font-size="13" fill="#374151">Coleta registrada com horário</text>
+  <text x="40" y="290" text-anchor="start" font-family="Inter, Arial, Helvetica, sans-serif" font-size="14" fill="#374151">Exemplo ilustrativo: a coleta 2 nem baixa o arquivo, porque tamanho e data não mudaram.</text>
+  <text x="40" y="312" text-anchor="start" font-family="Inter, Arial, Helvetica, sans-serif" font-size="14" fill="#374151">Quando a fonte muda o arquivo, a versão anterior continua guardada com a sua impressão.</text>
+</svg>

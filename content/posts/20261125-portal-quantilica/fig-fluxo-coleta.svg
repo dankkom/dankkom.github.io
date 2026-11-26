@@ -1,0 +1,37 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 300" width="800" height="300" role="img" aria-label="Fluxo do dado: do órgão ao portal">
+  <title>Fluxo do dado: do órgão ao portal</title>
+  <desc>Cinco etapas em sequência: o órgão publica, o coletor baixa, o bruto é guardado com SHA-256, o dado vira Parquet e banco, e o portal publica. Um registro de versões ligado ao coletor evita baixar o que não mudou.</desc>
+  <rect width="800" height="300" fill="#ffffff"/>
+  <rect x="20" y="60" width="134" height="92" rx="8" fill="#eff6ff" stroke="#1d4ed8" stroke-width="2"/>
+  <text x="87.0" y="90" text-anchor="middle" font-family="Inter, Arial, Helvetica, sans-serif" font-size="16" font-weight="700" fill="#111827">Órgão</text>
+  <text x="87.0" y="112" text-anchor="middle" font-family="Inter, Arial, Helvetica, sans-serif" font-size="13" fill="#374151">publica o</text>
+  <text x="87.0" y="130" text-anchor="middle" font-family="Inter, Arial, Helvetica, sans-serif" font-size="13" fill="#374151">arquivo oficial</text>
+  <line x1="158" y1="106.0" x2="172" y2="106.0" stroke="#374151" stroke-width="2"/>
+  <polygon points="172,106.0 165,101.0 165,111.0" fill="#374151"/>
+  <rect x="176" y="60" width="134" height="92" rx="8" fill="#eff6ff" stroke="#1d4ed8" stroke-width="2"/>
+  <text x="243.0" y="90" text-anchor="middle" font-family="Inter, Arial, Helvetica, sans-serif" font-size="16" font-weight="700" fill="#111827">Coletor</text>
+  <text x="243.0" y="112" text-anchor="middle" font-family="Inter, Arial, Helvetica, sans-serif" font-size="13" fill="#374151">baixa como</text>
+  <text x="243.0" y="130" text-anchor="middle" font-family="Inter, Arial, Helvetica, sans-serif" font-size="13" fill="#374151">foi publicado</text>
+  <line x1="314" y1="106.0" x2="328" y2="106.0" stroke="#374151" stroke-width="2"/>
+  <polygon points="328,106.0 321,101.0 321,111.0" fill="#374151"/>
+  <rect x="332" y="60" width="134" height="92" rx="8" fill="#eff6ff" stroke="#1d4ed8" stroke-width="2"/>
+  <text x="399.0" y="90" text-anchor="middle" font-family="Inter, Arial, Helvetica, sans-serif" font-size="16" font-weight="700" fill="#111827">Bruto</text>
+  <text x="399.0" y="112" text-anchor="middle" font-family="Inter, Arial, Helvetica, sans-serif" font-size="13" fill="#374151">guardado intacto</text>
+  <text x="399.0" y="130" text-anchor="middle" font-family="Inter, Arial, Helvetica, sans-serif" font-size="13" fill="#374151">+ SHA-256</text>
+  <line x1="470" y1="106.0" x2="484" y2="106.0" stroke="#374151" stroke-width="2"/>
+  <polygon points="484,106.0 477,101.0 477,111.0" fill="#374151"/>
+  <rect x="488" y="60" width="134" height="92" rx="8" fill="#eff6ff" stroke="#1d4ed8" stroke-width="2"/>
+  <text x="555.0" y="90" text-anchor="middle" font-family="Inter, Arial, Helvetica, sans-serif" font-size="16" font-weight="700" fill="#111827">Tabelas</text>
+  <text x="555.0" y="112" text-anchor="middle" font-family="Inter, Arial, Helvetica, sans-serif" font-size="13" fill="#374151">Parquet e</text>
+  <text x="555.0" y="130" text-anchor="middle" font-family="Inter, Arial, Helvetica, sans-serif" font-size="13" fill="#374151">banco de dados</text>
+  <line x1="626" y1="106.0" x2="640" y2="106.0" stroke="#374151" stroke-width="2"/>
+  <polygon points="640,106.0 633,101.0 633,111.0" fill="#374151"/>
+  <rect x="644" y="60" width="134" height="92" rx="8" fill="#eff6ff" stroke="#1d4ed8" stroke-width="2"/>
+  <text x="711.0" y="90" text-anchor="middle" font-family="Inter, Arial, Helvetica, sans-serif" font-size="16" font-weight="700" fill="#111827">Portal</text>
+  <text x="711.0" y="112" text-anchor="middle" font-family="Inter, Arial, Helvetica, sans-serif" font-size="13" fill="#374151">séries, painéis</text>
+  <text x="711.0" y="130" text-anchor="middle" font-family="Inter, Arial, Helvetica, sans-serif" font-size="13" fill="#374151">e downloads</text>
+  <line x1="243.0" y1="152" x2="243.0" y2="210" stroke="#6b7280" stroke-width="2" stroke-dasharray="6 4"/>
+  <rect x="93.0" y="210" width="300" height="66" rx="8" fill="#f9fafb" stroke="#6b7280" stroke-width="1.5"/>
+  <text x="243.0" y="236" text-anchor="middle" font-family="Inter, Arial, Helvetica, sans-serif" font-size="15" font-weight="700" fill="#111827">Ledger: registro de versões</text>
+  <text x="243.0" y="258" text-anchor="middle" font-family="Inter, Arial, Helvetica, sans-serif" font-size="13" fill="#374151">se tamanho e data não mudaram, não baixa</text>
+</svg>

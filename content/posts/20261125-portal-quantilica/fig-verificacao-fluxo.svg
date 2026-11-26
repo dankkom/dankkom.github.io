@@ -1,0 +1,27 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 370" width="800" height="370" role="img" aria-label="Como conferir um número contra a origem">
+  <title>Como conferir um número contra a origem</title>
+  <desc>Três passos: baixar o arquivo na origem, calcular o SHA-256 e comparar com a impressão da página. Se forem iguais, o arquivo é o copiado; se forem diferentes, a fonte pode ter republicado o arquivo e é preciso conferir o histórico.</desc>
+  <rect width="800" height="370" fill="#ffffff"/>
+  <rect x="260" y="16" width="280" height="46" rx="8" fill="#eff6ff" stroke="#1d4ed8" stroke-width="2"/>
+  <text x="400" y="44" text-anchor="middle" font-family="Inter, Arial, Helvetica, sans-serif" font-size="15" font-weight="700" fill="#111827">1. Baixe o arquivo na origem</text>
+  <line x1="400" y1="62" x2="400" y2="77" stroke="#374151" stroke-width="2"/>
+  <polygon points="400,84 395,76 405,76" fill="#374151"/>
+  <rect x="260" y="84" width="280" height="46" rx="8" fill="#eff6ff" stroke="#1d4ed8" stroke-width="2"/>
+  <text x="400" y="112" text-anchor="middle" font-family="Inter, Arial, Helvetica, sans-serif" font-size="15" font-weight="700" fill="#111827">2. Calcule o SHA-256 (sha256sum)</text>
+  <line x1="400" y1="130" x2="400" y2="145" stroke="#374151" stroke-width="2"/>
+  <polygon points="400,152 395,144 405,144" fill="#374151"/>
+  <rect x="230" y="152" width="340" height="52" rx="8" fill="#f9fafb" stroke="#9ca3af" stroke-width="2"/>
+  <text x="400" y="183" text-anchor="middle" font-family="Inter, Arial, Helvetica, sans-serif" font-size="15" font-weight="700" fill="#111827">3. Compare com a impressão da página</text>
+  <line x1="400" y1="204" x2="400" y2="224" stroke="#374151" stroke-width="2"/>
+  <line x1="200" y1="224" x2="600" y2="224" stroke="#374151" stroke-width="2"/>
+  <line x1="200" y1="224" x2="200" y2="250" stroke="#374151" stroke-width="2"/>
+  <line x1="600" y1="224" x2="600" y2="250" stroke="#374151" stroke-width="2"/>
+  <rect x="40" y="250" width="320" height="96" rx="8" fill="#f0fdf4" stroke="#15803d" stroke-width="2"/>
+  <text x="200" y="280" text-anchor="middle" font-family="Inter, Arial, Helvetica, sans-serif" font-size="16" font-weight="700" fill="#15803d">Iguais</text>
+  <text x="200" y="302" text-anchor="middle" font-family="Inter, Arial, Helvetica, sans-serif" font-size="14" fill="#374151">O arquivo que você tem é o que</text>
+  <text x="200" y="322" text-anchor="middle" font-family="Inter, Arial, Helvetica, sans-serif" font-size="14" fill="#374151">o portal copiou naquela coleta.</text>
+  <rect x="440" y="250" width="320" height="96" rx="8" fill="#fef2f2" stroke="#b91c1c" stroke-width="2"/>
+  <text x="600" y="280" text-anchor="middle" font-family="Inter, Arial, Helvetica, sans-serif" font-size="16" font-weight="700" fill="#b91c1c">Diferentes</text>
+  <text x="600" y="302" text-anchor="middle" font-family="Inter, Arial, Helvetica, sans-serif" font-size="14" fill="#374151">A fonte pode ter republicado o arquivo.</text>
+  <text x="600" y="322" text-anchor="middle" font-family="Inter, Arial, Helvetica, sans-serif" font-size="14" fill="#374151">Confira o histórico de versões.</text>
+</svg>

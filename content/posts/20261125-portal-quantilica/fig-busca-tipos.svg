@@ -1,0 +1,44 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 448" width="800" height="448" role="img" aria-label="Busca por IPCA: sete tipos de resultado">
+  <title>Busca por IPCA: sete tipos de resultado</title>
+  <desc>A palavra IPCA leva a sete tipos de resultado: séries (10), painéis (2), tabelas do SIDRA (12), contas públicas (1), títulos do Tesouro Direto (12), datasets (1) e análises (24).</desc>
+  <rect width="800" height="448" fill="#ffffff"/>
+  <rect x="40" y="130" width="150" height="56" rx="8" fill="#1d4ed8" stroke="#1d4ed8" stroke-width="2"/>
+  <text x="115" y="155" text-anchor="middle" font-family="Inter, Arial, Helvetica, sans-serif" font-size="18" font-weight="700" fill="#ffffff">IPCA</text>
+  <text x="115" y="174" text-anchor="middle" font-family="Inter, Arial, Helvetica, sans-serif" font-size="13" fill="#ffffff">uma palavra</text>
+  <path d="M190 158 C 230 158, 230 52, 262 52" fill="none" stroke="#374151" stroke-width="1.5"/>
+  <rect x="262" y="30" width="300" height="44" rx="8" fill="#f9fafb" stroke="#9ca3af" stroke-width="2"/>
+  <text x="282" y="58" text-anchor="start" font-family="Inter, Arial, Helvetica, sans-serif" font-size="15" font-weight="700" fill="#111827">Séries</text>
+  <rect x="580" y="36" width="90" height="32" rx="8" fill="#eff6ff" stroke="#1d4ed8" stroke-width="2"/>
+  <text x="625" y="57" text-anchor="middle" font-family="Inter, Arial, Helvetica, sans-serif" font-size="14" font-weight="700" fill="#111827">10 resultados</text>
+  <path d="M190 158 C 230 158, 230 106, 262 106" fill="none" stroke="#374151" stroke-width="1.5"/>
+  <rect x="262" y="84" width="300" height="44" rx="8" fill="#f9fafb" stroke="#9ca3af" stroke-width="2"/>
+  <text x="282" y="112" text-anchor="start" font-family="Inter, Arial, Helvetica, sans-serif" font-size="15" font-weight="700" fill="#111827">Painéis</text>
+  <rect x="580" y="90" width="90" height="32" rx="8" fill="#eff6ff" stroke="#1d4ed8" stroke-width="2"/>
+  <text x="625" y="111" text-anchor="middle" font-family="Inter, Arial, Helvetica, sans-serif" font-size="14" font-weight="700" fill="#111827">2 resultados</text>
+  <path d="M190 158 C 230 158, 230 160, 262 160" fill="none" stroke="#374151" stroke-width="1.5"/>
+  <rect x="262" y="138" width="300" height="44" rx="8" fill="#f9fafb" stroke="#9ca3af" stroke-width="2"/>
+  <text x="282" y="166" text-anchor="start" font-family="Inter, Arial, Helvetica, sans-serif" font-size="15" font-weight="700" fill="#111827">Tabelas do SIDRA</text>
+  <rect x="580" y="144" width="90" height="32" rx="8" fill="#eff6ff" stroke="#1d4ed8" stroke-width="2"/>
+  <text x="625" y="165" text-anchor="middle" font-family="Inter, Arial, Helvetica, sans-serif" font-size="14" font-weight="700" fill="#111827">12 resultados</text>
+  <path d="M190 158 C 230 158, 230 214, 262 214" fill="none" stroke="#374151" stroke-width="1.5"/>
+  <rect x="262" y="192" width="300" height="44" rx="8" fill="#f9fafb" stroke="#9ca3af" stroke-width="2"/>
+  <text x="282" y="220" text-anchor="start" font-family="Inter, Arial, Helvetica, sans-serif" font-size="15" font-weight="700" fill="#111827">Contas públicas</text>
+  <rect x="580" y="198" width="90" height="32" rx="8" fill="#eff6ff" stroke="#1d4ed8" stroke-width="2"/>
+  <text x="625" y="219" text-anchor="middle" font-family="Inter, Arial, Helvetica, sans-serif" font-size="14" font-weight="700" fill="#111827">1 resultado</text>
+  <path d="M190 158 C 230 158, 230 268, 262 268" fill="none" stroke="#374151" stroke-width="1.5"/>
+  <rect x="262" y="246" width="300" height="44" rx="8" fill="#f9fafb" stroke="#9ca3af" stroke-width="2"/>
+  <text x="282" y="274" text-anchor="start" font-family="Inter, Arial, Helvetica, sans-serif" font-size="15" font-weight="700" fill="#111827">Títulos do Tesouro Direto</text>
+  <rect x="580" y="252" width="90" height="32" rx="8" fill="#eff6ff" stroke="#1d4ed8" stroke-width="2"/>
+  <text x="625" y="273" text-anchor="middle" font-family="Inter, Arial, Helvetica, sans-serif" font-size="14" font-weight="700" fill="#111827">12 resultados</text>
+  <path d="M190 158 C 230 158, 230 322, 262 322" fill="none" stroke="#374151" stroke-width="1.5"/>
+  <rect x="262" y="300" width="300" height="44" rx="8" fill="#f9fafb" stroke="#9ca3af" stroke-width="2"/>
+  <text x="282" y="328" text-anchor="start" font-family="Inter, Arial, Helvetica, sans-serif" font-size="15" font-weight="700" fill="#111827">Datasets do catálogo</text>
+  <rect x="580" y="306" width="90" height="32" rx="8" fill="#eff6ff" stroke="#1d4ed8" stroke-width="2"/>
+  <text x="625" y="327" text-anchor="middle" font-family="Inter, Arial, Helvetica, sans-serif" font-size="14" font-weight="700" fill="#111827">1 resultado</text>
+  <path d="M190 158 C 230 158, 230 376, 262 376" fill="none" stroke="#374151" stroke-width="1.5"/>
+  <rect x="262" y="354" width="300" height="44" rx="8" fill="#f9fafb" stroke="#9ca3af" stroke-width="2"/>
+  <text x="282" y="382" text-anchor="start" font-family="Inter, Arial, Helvetica, sans-serif" font-size="15" font-weight="700" fill="#111827">Análises</text>
+  <rect x="580" y="360" width="90" height="32" rx="8" fill="#eff6ff" stroke="#1d4ed8" stroke-width="2"/>
+  <text x="625" y="381" text-anchor="middle" font-family="Inter, Arial, Helvetica, sans-serif" font-size="14" font-weight="700" fill="#111827">24 resultados</text>
+  <text x="40" y="424" text-anchor="start" font-family="Inter, Arial, Helvetica, sans-serif" font-size="14" fill="#374151">Cada tipo mostra os resultados mais relevantes. Total: 62 resultados.</text>
+</svg>
